@@ -1,6 +1,8 @@
-# Kinder-ABC-Lern-Tafeln
+# Kinder-Lerntafeln
 
-136 Lerntafeln in DIN A4 zum Ausdrucken, gemacht für die 1. Klasse.
+Lerntafeln in DIN A4 zum Ausdrucken, gemacht für die 1. Klasse: 136 ABC-Tafeln und 35 Mathe-Tafeln.
+
+## ABC-Tafeln
 
 **Mit Vorschau ansehen: https://vrilyassluxion.github.io/lernen/abc-tafeln/**
 
@@ -17,5 +19,19 @@
 
 - `einzeln/`: jedes Blatt als eigene PDF
 - `bilder/`: Vorschaubilder, klein und groß
+
+## Mathe-Tafeln
+
+**Mit Vorschau ansehen: https://vrilyassluxion.github.io/lernen/mathe-tafeln/**
+
+**[⬇ Alle Mathe-Tafeln in einer PDF (35 Blätter)](mathe/pdf/0_ALLES_Mathe_35_Blaetter.pdf)**
+
+| Vorschau | Paket | Blätter | PDF |
+|---|---|---|---|
+| <img src="mathe/bilder/klein/poster-01.webp" width="110"> | Zahlen-Poster 0–20 | 2 | [laden](mathe/pdf/M1_Zahlen-Poster.pdf) |
+| <img src="mathe/bilder/klein/zahlen-04.webp" width="110"> | Zahlen 0–10 | 11 | [laden](mathe/pdf/M2_Zahlen_0-10.pdf) |
+| <img src="mathe/bilder/klein/haeuser-05.webp" width="110"> | Zahlenhäuser und verliebte Zahlen | 10 | [laden](mathe/pdf/M3_Zahlenhaeuser.pdf) |
+| <img src="mathe/bilder/klein/rechnen-01.webp" width="110"> | Plus und Minus bis 10 | 10 | [laden](mathe/pdf/M4_Plus_Minus_bis_10.pdf) |
+| <img src="mathe/bilder/klein/vergleichen-01.webp" width="110"> | Größer, kleiner, gleich | 2 | [laden](mathe/pdf/M5_Groesser_Kleiner.pdf) |
 
 Drucken: Papierformat A4, Skalierung 100 %.
