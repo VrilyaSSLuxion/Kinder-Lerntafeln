@@ -35,3 +35,14 @@ Lerntafeln in DIN A4 zum Ausdrucken, gemacht für die 1. Klasse: 136 ABC-Tafeln 
 | <img src="mathe/bilder/klein/vergleichen-01.webp" width="110"> | Größer, kleiner, gleich | 2 | [laden](mathe/pdf/M5_Groesser_Kleiner.pdf) |
 
 Drucken: Papierformat A4, Skalierung 100 %.
+
+## Schwarz-Weiß (spart Druckerfarbe)
+
+Jedes Paket gibt es auch in Schwarz-Weiß: Ordner [`sw/`](sw/) (ABC) und [`mathe/sw/`](mathe/sw/) (Mathe).
+
+## Wie das Projekt entstanden ist
+
+- [Chatverlauf](projekt/Chatverlauf.md): Idee und Planung im Chat mit Claude
+- [Fotos](projekt/fotos/): Fotos der Schulblätter und markierte Wünsche
+- [Generator](projekt/generator/): Python-Skripte, die alle Blätter erzeugen
+- Anleitung für Eltern: https://vrilyassluxion.github.io/lernen/anleitung/
