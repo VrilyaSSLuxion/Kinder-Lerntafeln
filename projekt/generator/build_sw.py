@@ -21,6 +21,7 @@ QUELLEN = {  # Ziel-PDF: HTML-Datei
     "0_ALLE_Tafeln": "0_ALLE_Tafeln.html", "1_ABC_Poster": "1_ABC_Poster.html",
     "2_Buchstaben_A-Z": "2_Buchstaben_A-Z.html", "3_Woerter": "3_Woerter.html", "4_Namen": "4_Namen.html",
     "5_Saetze_1-100": "5_Saetze_1-100.html", "6_Schul-Leseblaetter": "schule_alle.html",
+    "7_Satz-Blaetter": "7_Satz-Blaetter.html", "8_Geschichten": "8_Geschichten.html",
     "M0_ALLE_Mathe": "mathe/M0_ALLE_Mathe.html", "M1_Zahlen-Poster": "mathe/M1_Zahlen-Poster.html",
     "M2_Zahlen_0-10": "mathe/M2_Zahlen_0-10.html", "M3_Zahlenhaeuser": "mathe/M3_Zahlenhaeuser.html",
     "M4_Plus_Minus_bis_10": "mathe/M4_Plus_Minus_bis_10.html", "M5_Groesser_Kleiner": "mathe/M5_Groesser_Kleiner.html",
@@ -30,6 +31,8 @@ FEST = {"1d4ed8": "111111", "dc2626": "8c8c8c",   # Silben blau/rot
 EXTRA = """
 .emoji { filter: grayscale(1); }
 .page[style] { --bg: #ffffff !important; }
+.szene .hg { filter: grayscale(1) brightness(1.12); }
+.szene .ding .emoji, .szene .ding svg { filter: grayscale(1) !important; }
 """
 
 
@@ -54,7 +57,10 @@ def grau(m):
 
 
 def schwarzweiss(html):
-    html = re.sub(r"#([0-9a-fA-F]{6}|[0-9a-fA-F]{3})(?![0-9a-fA-F])", grau, html)
+    # Szenen-Hintergründe (Geschichten) nicht umfärben, nur per Filter grau machen
+    teile = re.split(r'(<svg class="hg".*?</svg>)', html, flags=re.S)
+    html = "".join(t if t.startswith('<svg class="hg"') else
+                   re.sub(r"#([0-9a-fA-F]{6}|[0-9a-fA-F]{3})(?![0-9a-fA-F])", grau, t) for t in teile)
     return html.replace("</style>", EXTRA + "</style>", 1)
 
 
